@@ -9,10 +9,12 @@ const About = () => {
         <article>
           <SectionTitle text="About Me" />
           <p className="text-slate-600 mt-8 leading-loose">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Labore
-            suscipit et aliquid consequuntur consectetur magni quidem impedit
-            numquam vitae. Voluptate ad nisi officiis consequuntur omnis
-            quisquam asperiores cumque ipsam ut?
+            I&apos;m a passionate developer who loves building web apps as a
+            hobby. From crafting clean, responsive frontends with React to
+            designing RESTful APIs with Node.js and Express, I enjoy the full
+            journey of bringing ideas to life on the web. When I&apos;m not
+            coding, I&apos;m exploring new technologies and finding ways to
+            make things faster, simpler, and more useful.
           </p>
         </article>
       </div>
