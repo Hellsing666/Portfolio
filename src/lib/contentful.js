@@ -19,7 +19,7 @@ export const getProjects = async () => {
       title,
       text,
       url: url || "#",
-      github: github || "#",
+      github: github || null,
       img: image?.fields?.file?.url
         ? `https:${image.fields.file.url}`
         : "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=800",
